@@ -9,6 +9,8 @@
 ## What it is
 
 ![Osmos](image.png)
+
+
 Project Osmos is the data engineering agent for Microsoft Fabric. In GitHub Copilot CLI, you describe a complete outcome: the sources, the transformations, the outputs and how to prove it worked. Osmos turns that into one task that plans the work, writes and runs Spark notebooks in Fabric, creates Delta tables and checks the results against your success criteria.
 
 The task runs in Fabric, not on your laptop. It keeps going after you close your terminal, and you can follow it in the lakehouse.
