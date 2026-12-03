@@ -1,6 +1,7 @@
 # Get started with the Fabric data engineering agent (Project Osmos)
+*Your data engineering to-do list, handed to an agent.*
 
-> **Preview.** Project Osmos is a preview feature: it isn't meant for production workloads, has no SLA and may only be available in some regions. This guide was checked against Microsoft Learn on 30 November 2026.
+> **Preview.** Project Osmos is a preview feature, has no SLA and may only be available in some regions. This guide was checked against Microsoft Learn on 30 November 2026.
 
 **Follow these steps to run the same demo yourself.**
 
